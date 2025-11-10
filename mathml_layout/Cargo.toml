@@ -1,0 +1,22 @@
+[package]
+name = "mathml_layout"
+version = "0.1.0"
+edition = "2021"
+authors = ["Chromium Blink Layout Port"]
+description = "MathML layout algorithm implementation based on Chromium Blink renderer"
+
+[dependencies]
+
+[lib]
+name = "mathml_layout"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mathml_demo"
+path = "src/main.rs"
+
+[profile.dev]
+opt-level = 0
+
+[profile.release]
+opt-level = 3
